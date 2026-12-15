@@ -14,7 +14,8 @@
   },
   "githubRepos": [
     "Nymmh/vrc-avatar-controller-cleaner",
-    "Nymmh/vrc-avatar-settings-manager"
+    "Nymmh/vrc-avatar-settings-manager",
+    "Nymmh/vrc-unity-network-preview"
   ],
   "packages": []
 }
