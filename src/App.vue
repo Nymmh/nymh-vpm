@@ -95,7 +95,7 @@ onMounted(() => {
       <article v-for="pkg in packages" :key="pkg.name" class="main__packages__row">
         <div class="main__packages__info">
           <h2>{{ pkg.displayName || pkg.name }}</h2>
-          <p>{{ pkg.description }}</p>
+          <p class="package-description">{{ pkg.description }}</p>
           <p class="main__packages__id">{{ pkg.name }}</p>
         </div>
         <span class="badge">{{ packageType(pkg) }}</span>
@@ -127,7 +127,7 @@ onMounted(() => {
     >
       <p class="package-detail__id">{{ selectedPackage.name }} · v{{ selectedPackage.version }}</p>
       <h3>Package Info</h3>
-      <p>{{ selectedPackage.description || 'No description provided.' }}</p>
+      <p class="package-description">{{ selectedPackage.description || 'No description provided.' }}</p>
       <h3>Author</h3>
       <p>
         <a
@@ -263,6 +263,10 @@ onMounted(() => {
       padding: 12px 20px;
     }
   }
+}
+
+.package-description {
+  white-space: pre-line;
 }
 
 .package-detail {
